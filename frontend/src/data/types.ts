@@ -31,6 +31,10 @@ export type PageResult = {
 export type ActionResult = {
   ok: boolean
   message: string
+  /** 业务冲突（例如路径编号已被另一条旧记录占用），UI 应保留本次核对并提示重选 */
+  conflict?: boolean
+  /** 冲突时涉及的已有记录编号等附加信息 */
+  conflictId?: number
 }
 
 export type OverviewResult = {

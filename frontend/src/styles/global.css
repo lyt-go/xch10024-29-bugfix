@@ -253,3 +253,49 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* 旧资料恢复横幅与核对标记 */
+.recovery-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #fff8ec;
+  border: 1px solid #e3c48a;
+  border-left: 5px solid #ab6e29;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 4px 0 12px;
+}
+.recovery-banner-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 13px; line-height: 1.6; color: #5b431f; }
+.recovery-banner-body strong { font-size: 15px; color: #7a4d12; }
+.recovery-messages { margin: 2px 0 0; padding-left: 18px; color: #8a6a35; font-size: 12px; }
+.recovery-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 1.7;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.recovery-tag.review { background: #fdecec; color: #b42318; border: 1px solid #f3c2bd; }
+.recovery-tag.ok { background: #e7f4ec; color: #166534; border: 1px solid #bfe3cd; }
+.recovery-link { font-weight: 700; }
+.notice-text {
+  margin: 6px 0 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #e7f4ec;
+  border: 1px solid #bfe3cd;
+  color: #166534;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.modal-notice { margin: 8px 0; }
+.modal-hint { color: var(--muted); font-size: 13px; line-height: 1.7; margin: 0 0 12px; }
+.modal-error { margin: 8px 0; font-size: 13px; line-height: 1.6; }
+[data-testid="page-error"] { margin-left: 12px; }
+
